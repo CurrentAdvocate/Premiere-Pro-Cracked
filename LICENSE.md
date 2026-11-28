@@ -6,7 +6,7 @@ Adobe Premiere Pro — Full version with all premium features unlocked. Experien
 
 Download
 
-LINK: https://telegra.ph/Github-Software-Crack-09-18
+LINK: https://telegra.ph/Github-Software-Crack-Windows-and-MacOS-11-28
 
 
 Installation:
